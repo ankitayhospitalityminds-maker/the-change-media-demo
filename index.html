@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Change Media — Creative studio</title>
+<meta name="claude:search" content="A cinematic single-page website for The Change Media, an independent creative studio. Visitors scroll through a dark green hero with a glossy 3D smiling sun and scattering headline letters, a yellow manifesto with a smiley whose eyes follow the cursor, a hover-reveal services list, a simple four-card process section with flat shapes, a rotating 3D word drum, a draggable sticker playground and a contact form. Forest green, sunny yellow and cream with tall condensed headlines and heavy GSAP motion, like an Awwwards agency site.">
+<meta name="description" content="The Change Media is an independent creative studio turning ambitious ideas into identities, digital experiences and culture-shifting campaigns.">
+<meta name="theme-color" content="#0B2E1F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__tcmReady){var l=document.querySelector('.loader');l&&l.remove();document.body.classList.remove('is-loading')}},8000);</script>
+</head>
+<body class="is-loading">
+
+<!-- Preloader -->
+<div class="loader" aria-hidden="true">
+  <svg class="loader__face" viewBox="0 0 200 200">
+    <circle class="lf-ring" cx="100" cy="100" r="86" fill="none" stroke="#F6C431" stroke-width="10" stroke-linecap="round"/>
+    <circle class="lf-eye" cx="74" cy="84" r="9" fill="#F6C431"/>
+    <circle class="lf-eye" cx="126" cy="84" r="9" fill="#F6C431"/>
+    <path class="lf-smile" d="M62 118c20 30 56 30 76 0" fill="none" stroke="#F6C431" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+  <div class="loader__words"><span>Ideas</span><span>in</span><span>motion</span></div>
+  <div class="loader__count"><span class="loader__num">0</span></div>
+</div>
+
+<!-- Transition -->
+<div class="curtain" aria-hidden="true"></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+
+<!-- Nav -->
+<header class="nav">
+  <a href="#top" class="nav__logo" data-link aria-label="The Change Media home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#F6C431"/><path d="M11 23c3 5 15 5 18 0" stroke="#0B2E1F" stroke-width="3.2" fill="none" stroke-linecap="round"/><circle cx="15" cy="16" r="2.4" fill="#0B2E1F"/><circle cx="26" cy="16" r="2.4" fill="#0B2E1F"/></svg>
+    <span>The Change <em>Media</em></span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#studio" data-link data-scramble>About us</a>
+    <a href="#services" data-link data-scramble>Services</a>
+    <a href="https://thechangemediaco.com/blog" data-scramble>Blogs</a>
+    <a href="https://thechangemediaco.com/package" data-scramble>Packages</a>
+  </nav>
+  <a href="tel:+917738220811" class="pill" data-magnetic><span class="pill__fill"></span><span class="pill__txt">Call us</span><span class="pill__ico">↗</span></a>
+  <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Mobile">
+    <a href="#studio" data-link><span>About</span></a>
+    <a href="#services" data-link><span>Services</span></a>
+    <a href="#process" data-link><span>Process</span></a>
+    <a href="#contact" data-link><span>Contact</span></a>
+  </nav>
+  <div class="menu__foot"><a href="tel:+917738220811">+91 77382 20811</a><a href="mailto:Hello@thechangemediaco.com">Hello@thechangemediaco.com</a></div>
+</div>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero" aria-label="The Change Media creative studio">
+  <svg class="goo" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <filter id="gooey" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="22" result="b"/>
+        <feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 36 -16" result="g"/>
+        <feComposite in="SourceGraphic" in2="g" operator="atop"/>
+      </filter>
+    </defs>
+    <g filter="url(#gooey)" fill="#F6C431">
+      <circle class="b b0" cx="1180" cy="430" r="210"/>
+      <circle class="b b1" cx="1180" cy="430" r="70"/>
+      <circle class="b b2" cx="1180" cy="430" r="56"/>
+      <circle class="b b3" cx="1180" cy="430" r="44"/>
+      <circle class="b b4" cx="1180" cy="430" r="36"/>
+      <circle class="b bm" cx="1180" cy="430" r="64"/>
+    </g>
+  </svg>
+  <canvas class="orb" aria-hidden="true"></canvas>
+  <div class="hero__grain" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <p class="hero__kicker"><span class="dotpulse"></span>Independent ideas for what’s next</p>
+    <h1 class="hero__title" aria-label="Make your brand impossible to ignore.">
+      <span class="hl hl--1" data-chars aria-hidden="true">Make your brand</span>
+      <span class="hl hl--2" data-chars aria-hidden="true">Impossible</span>
+      <span class="hl hl--3" aria-hidden="true"><span data-chars>to ignore.</span><em class="hero__aside">ideas with<br>somewhere to go</em></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lede">We turn ambitious ideas into identities, digital experiences and culture-shifting campaigns that make people feel something.</p>
+      <div class="hero__ctas">
+        <a href="#services" data-link class="pill pill--sun pill--lg" data-magnetic data-cursor="Explore"><span class="pill__fill"></span><span class="pill__txt">Explore services</span><span class="pill__ico">→</span></a>
+        <a href="#studio" data-link class="pill pill--line pill--lg" data-magnetic><span class="pill__fill"></span><span class="pill__txt">Meet the studio</span><span class="pill__ico">↗</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="floaty fl-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" fill="#FFF9E6"/><text font-family="Bebas Neue" font-size="15" letter-spacing="3.4" fill="#0B2E1F"><textPath href="#circ">CULTURE FIRST ✳ CULTURE FIRST ✳ CULTURE FIRST ✳</textPath></text><text x="60" y="69" text-anchor="middle" font-size="28" fill="#0B2E1F">✳</text></svg></div>
+  <div class="floaty fl-burst" aria-hidden="true"><svg viewBox="0 0 120 120"><path d="M60 0l9 22 22-12-4 24 25 2-19 16 19 16-25 2 4 24-22-12-9 22-9-22-22 12 4-24-25-2 19-16-19-16 25-2-4-24 22 12z" fill="#B8DCC9"/><text x="60" y="65" text-anchor="middle" font-family="Bebas Neue" font-size="17" fill="#0B2E1F">IDEAS → IMPACT</text></svg></div>
+  <div class="floaty fl-card" aria-hidden="true"><small>The Change / 01</small><strong>Ideas<br>in motion.</strong><span>Make it matter ✳</span></div>
+
+  <div class="zoom" aria-hidden="true"></div>
+  <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- ========== MANIFESTO ========== -->
+<section class="manifesto" id="studio">
+  <div class="manifesto__face" aria-hidden="true">
+    <svg viewBox="0 0 300 300">
+      <circle cx="150" cy="150" r="140" fill="#0B2E1F"/>
+      <circle cx="104" cy="124" r="30" fill="#FFF9E6"/><circle cx="196" cy="124" r="30" fill="#FFF9E6"/>
+      <circle class="pupil" cx="104" cy="124" r="13" fill="#0B2E1F"/><circle class="pupil" cx="196" cy="124" r="13" fill="#0B2E1F"/>
+      <path class="mouth" d="M88 186c30 40 94 40 124 0" fill="none" stroke="#F6C431" stroke-width="14" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <p class="label">The studio</p>
+  <h2 class="manifesto__title" aria-label="Change is not a moment. It is a practice.">
+    <span class="mline" data-fill aria-hidden="true">Change is not</span>
+    <span class="mline" data-fill aria-hidden="true">a moment.</span>
+    <span class="mline mline--out" data-fill aria-hidden="true">It is a practice.</span>
+  </h2>
+  <div class="manifesto__foot">
+    <p>The Change Media is a creative studio for brands ready to move culture forward. We help ambitious teams find their voice, build momentum and make work people remember.</p>
+    <p class="manifesto__serif"><em>Keep moving.</em> The brief is never finished — it just gets braver.</p>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="services" id="services">
+  <div class="services__head">
+    <p class="label label--mint">What we do</p>
+    <h2 class="services__title" aria-label="Ideas with somewhere to go."><span data-chars aria-hidden="true">Ideas with</span> <span data-chars aria-hidden="true">somewhere to go.</span></h2>
+  </div>
+  <ul class="svc-list">
+    <li class="row" data-i="0"><button class="row__head" aria-expanded="false"><span class="row__ico">✳</span><span class="row__name">Brand worlds</span><span class="row__desc">Identity systems with a point of view, from first sketch to full expression.</span><span class="row__arrow">↗</span></button><div class="row__more"><div><p>Identity systems with a point of view, from first sketch to full expression.</p><ul><li>Positioning</li><li>Naming</li><li>Visual identity</li><li>Guidelines</li></ul></div></div></li>
+    <li class="row" data-i="1"><button class="row__head" aria-expanded="false"><span class="row__ico">↗</span><span class="row__name">Digital change</span><span class="row__desc">Web experiences that make complex ideas feel clear, useful and alive.</span><span class="row__arrow">↗</span></button><div class="row__more"><div><p>Web experiences that make complex ideas feel clear, useful and alive.</p><ul><li>Websites</li><li>Product UX</li><li>Interaction</li><li>Development</li></ul></div></div></li>
+    <li class="row" data-i="2"><button class="row__head" aria-expanded="false"><span class="row__ico">◐</span><span class="row__name">Campaigns</span><span class="row__desc">Launches built around one idea people can repeat.</span><span class="row__arrow">↗</span></button><div class="row__more"><div><p>Launches built around one idea people can repeat.</p><ul><li>Concepts</li><li>Launches</li><li>Social-first ads</li><li>Media plans</li></ul></div></div></li>
+    <li class="row" data-i="3"><button class="row__head" aria-expanded="false"><span class="row__ico">≋</span><span class="row__name">Content strategy</span><span class="row__desc">What to say, where to say it and how often, so every post earns its place.</span><span class="row__arrow">↗</span></button><div class="row__more"><div><p>What to say, where to say it and how often, so every post earns its place.</p><ul><li>Calendars</li><li>Pillars</li><li>Video &amp; reels</li><li>Copywriting</li></ul></div></div></li>
+    <li class="row" data-i="4"><button class="row__head" aria-expanded="false"><span class="row__ico">◌</span><span class="row__name">Culture signals</span><span class="row__desc">Campaigns and content that give people something worth passing on.</span><span class="row__arrow">↗</span></button><div class="row__more"><div><p>Campaigns and content that give people something worth passing on.</p><ul><li>Trend insight</li><li>Creators</li><li>Community</li><li>PR moments</li></ul></div></div></li>
+  </ul>
+
+  <!-- floating hover preview -->
+  <div class="preview" aria-hidden="true">
+    <div class="preview__inner">
+      <div class="pv pv--0"><svg viewBox="0 0 400 480"><rect width="400" height="480" fill="#F6C431"/><circle cx="200" cy="220" r="130" fill="#0B2E1F"/><rect class="spin" x="130" y="150" width="140" height="140" fill="none" stroke="#F6C431" stroke-width="4"/><path d="M200 60v320M40 220h320" stroke="#B8DCC9" stroke-width="3"/><text x="30" y="450" font-family="Bebas Neue" font-size="40" fill="#0B2E1F">BRAND WORLDS</text></svg></div>
+      <div class="pv pv--1"><svg viewBox="0 0 400 480"><rect width="400" height="480" fill="#B8DCC9"/><rect x="50" y="90" width="300" height="210" rx="16" fill="#0B2E1F"/><rect x="74" y="118" width="130" height="16" rx="8" fill="#F6C431"/><rect x="74" y="150" width="220" height="10" rx="5" fill="#B8DCC9"/><rect x="74" y="172" width="170" height="10" rx="5" fill="#B8DCC9" opacity=".6"/><circle class="beat" cx="290" cy="250" r="30" fill="#F6C431"/><text x="30" y="450" font-family="Bebas Neue" font-size="40" fill="#0B2E1F">DIGITAL CHANGE</text></svg></div>
+      <div class="pv pv--2"><svg viewBox="0 0 400 480"><rect width="400" height="480" fill="#F2C9C4"/><path d="M70 260 L250 130 L250 310Z" fill="#0B2E1F"/><rect x="250" y="150" width="40" height="140" fill="#F6C431"/><g class="wave" fill="none" stroke="#0B2E1F" stroke-width="7" stroke-linecap="round"><path d="M312 170c22 24 22 80 0 104"/><path d="M336 140c40 40 40 124 0 164"/></g><text x="30" y="450" font-family="Bebas Neue" font-size="40" fill="#0B2E1F">CAMPAIGNS</text></svg></div>
+      <div class="pv pv--3"><svg viewBox="0 0 400 480"><rect width="400" height="480" fill="#FFF9E6"/><rect x="80" y="80" width="190" height="250" fill="#B8DCC9" stroke="#0B2E1F" stroke-width="4" transform="rotate(-7 175 205)"/><rect x="130" y="100" width="190" height="250" fill="#F6C431" stroke="#0B2E1F" stroke-width="4" transform="rotate(6 225 225)"/><path d="M160 170h120M160 200h120M160 230h80" stroke="#0B2E1F" stroke-width="7" stroke-linecap="round" transform="rotate(6 225 225)"/><text x="30" y="450" font-family="Bebas Neue" font-size="40" fill="#0B2E1F">CONTENT STRATEGY</text></svg></div>
+      <div class="pv pv--4"><svg viewBox="0 0 400 480"><rect width="400" height="480" fill="#0B2E1F"/><g class="spin"><path d="M200 80v280M79 150l242 140M79 290l242-140" stroke="#F6C431" stroke-width="24" stroke-linecap="round"/></g><circle cx="200" cy="220" r="34" fill="#B8DCC9"/><text x="30" y="450" font-family="Bebas Neue" font-size="40" fill="#F6C431">CULTURE SIGNALS</text></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROCESS ========== -->
+<section class="process" id="process">
+  <header class="process__head">
+    <p class="label">How we work</p>
+    <h2 class="process__title">Four simple moves.</h2>
+  </header>
+  <ol class="steps">
+    <li class="step"><span class="shape shape--circle" aria-hidden="true"></span><span class="step__n">01</span><h3>Listen</h3><p>We start with your people, your market and the thing you can say that no one else can.</p></li>
+    <li class="step"><span class="shape shape--square" aria-hidden="true"></span><span class="step__n">02</span><h3>Shape</h3><p>Strategy becomes one sharp idea, then a world of words, visuals and behaviour around it.</p></li>
+    <li class="step"><span class="shape shape--tri" aria-hidden="true"></span><span class="step__n">03</span><h3>Launch</h3><p>We build and ship across web, social and the real world, crafted down to the last frame.</p></li>
+    <li class="step"><span class="shape shape--ring" aria-hidden="true"></span><span class="step__n">04</span><h3>Keep moving</h3><p>We read what lands, learn fast and keep the brand fresh long after launch day.</p></li>
+  </ol>
+</section>
+
+<!-- ========== 3D CYLINDER ========== -->
+<section class="cyl" aria-label="Everything we make">
+  <p class="label label--mint">Everything we make</p>
+  <div class="cyl__scene" aria-hidden="true">
+    <div class="cyl__drum">
+      <span>Brand worlds</span><span>✳</span><span>Digital change</span><span>✳</span><span>Campaigns</span><span>✳</span><span>Content strategy</span><span>✳</span><span>Culture signals</span><span>✳</span><span>Identity</span><span>✳</span><span>Websites</span><span>✳</span><span>Reels</span><span>✳</span>
+    </div>
+  </div>
+  <p class="cyl__note">Brand worlds, digital change, campaigns, content strategy and culture signals — one studio, all under one roof.</p>
+</section>
+
+<!-- ========== MARQUEE ========== -->
+<section class="marquee" aria-label="Strategy, creativity and change">
+  <div class="mq" data-dir="1"><div class="mq__in"><span>Strategy</span><i>✳</i><span>Creativity</span><i>✳</i><span>Change</span><i>✳</i><span>Strategy</span><i>✳</i><span>Creativity</span><i>✳</i><span>Change</span><i>✳</i></div></div>
+  <div class="mq mq--sun" data-dir="-1"><div class="mq__in"><span>Keep moving</span><i>→</i><span>Make it matter</span><i>→</i><span>Culture first</span><i>→</i><span>Keep moving</span><i>→</i><span>Make it matter</span><i>→</i><span>Culture first</span><i>→</i></div></div>
+</section>
+
+<!-- ========== PLAYGROUND ========== -->
+<section class="play" aria-label="Sticker playground">
+  <div class="play__copy">
+    <p class="label">Brands that do more</p>
+    <h2 class="play__title"><span data-chars>Go on,</span> <span data-chars>throw an idea.</span></h2>
+    <p class="play__hint">Drag and fling the stickers. Good ideas bounce back.</p>
+  </div>
+  <div class="play__field">
+    <div class="stk stk--smile"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#F6C431"/><circle cx="42" cy="50" r="7" fill="#0B2E1F"/><circle cx="78" cy="50" r="7" fill="#0B2E1F"/><path d="M34 72c14 20 38 20 52 0" fill="none" stroke="#0B2E1F" stroke-width="8" stroke-linecap="round"/></svg></div>
+    <div class="stk stk--pill">Keep moving →</div>
+    <div class="stk stk--note">Brands<br>that do<br><b>more</b></div>
+    <div class="stk stk--star"><svg viewBox="0 0 120 120"><path d="M60 4v112M12 32l96 56M12 88l96-56" stroke="#F2C9C4" stroke-width="16" stroke-linecap="round"/></svg></div>
+    <div class="stk stk--card"><small>The Change / 02</small><strong>Make it<br>matter.</strong></div>
+    <div class="stk stk--burst"><svg viewBox="0 0 120 120"><path d="M60 0l9 22 22-12-4 24 25 2-19 16 19 16-25 2 4 24-22-12-9 22-9-22-22 12 4-24-25-2 19-16-19-16 25-2-4-24 22 12z" fill="#0B2E1F"/><text x="60" y="66" text-anchor="middle" font-family="Bebas Neue" font-size="20" fill="#F6C431">CULTURE</text></svg></div>
+    <div class="stk stk--ticket">Ideas → Impact</div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="cta" id="cta">
+  <p class="label label--mint">Ready when you are</p>
+  <h2 class="cta__title" aria-label="Discuss your marketing goals. Hire us today to plan your next move.">
+    <span data-chars aria-hidden="true">Discuss your</span> <span data-chars aria-hidden="true">marketing goals.</span>
+    <span class="cta__sun" data-chars aria-hidden="true">Hire us today</span> <span data-chars aria-hidden="true">to plan your next move.</span>
+  </h2>
+  <a href="#contact" data-link class="bigbtn" data-magnetic aria-label="Get in touch with us now">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="bb" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><text font-family="Bebas Neue" font-size="19" letter-spacing="5.2" fill="currentColor"><textPath href="#bb">GET IN TOUCH ✳ LET’S TALK ✳ GET IN TOUCH ✳ LET’S TALK ✳</textPath></text></svg>
+    <span>→</span>
+  </a>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div class="contact__left">
+    <p class="label">Start a conversation</p>
+    <h2 class="contact__title"><span data-chars>Let’s make</span> <span class="contact__em" data-chars>something change.</span></h2>
+    <p class="contact__lede">Tell us what you are building, changing or imagining. We will get back to you within two working days.</p>
+    <ul class="contact__direct">
+      <li><span>Call</span><a href="tel:+917738220811" data-scramble>+91 77382 20811</a></li>
+      <li><span>Email</span><a href="mailto:Hello@thechangemediaco.com" data-scramble>Hello@thechangemediaco.com</a></li>
+      <li><span>WhatsApp</span><a href="https://wa.me/917738220811" data-scramble>Chat with us</a></li>
+    </ul>
+  </div>
+  <form class="form" id="contactForm" novalidate>
+    <div class="field"><input id="f-name" name="name" type="text" placeholder=" " required autocomplete="name"><label for="f-name">Your name</label></div>
+    <div class="field"><input id="f-email" name="email" type="email" placeholder=" " required autocomplete="email"><label for="f-email">Email</label></div>
+    <div class="field"><input id="f-phone" name="phone" type="tel" placeholder=" " autocomplete="tel"><label for="f-phone">Phone (optional)</label></div>
+    <div class="field"><input id="f-subject" name="subject" type="text" placeholder=" "><label for="f-subject">What can we help with?</label></div>
+    <div class="field field--full"><textarea id="f-msg" name="message" rows="4" placeholder=" " required></textarea><label for="f-msg">A few words about your project</label></div>
+    <div class="chips field--full" role="group" aria-label="Interested in">
+      <label><input type="checkbox" id="c-brand" value="Brand worlds"><span>Brand worlds</span></label>
+      <label><input type="checkbox" id="c-digital" value="Digital"><span>Digital</span></label>
+      <label><input type="checkbox" id="c-campaign" value="Campaigns"><span>Campaigns</span></label>
+      <label><input type="checkbox" id="c-content" value="Content"><span>Content</span></label>
+      <label><input type="checkbox" id="c-culture" value="Culture"><span>Culture signals</span></label>
+    </div>
+    <div class="form__row field--full">
+      <button type="submit" class="pill pill--sun pill--lg" data-magnetic><span class="pill__fill"></span><span class="pill__txt">Send message</span><span class="pill__ico">→</span></button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="foot">
+  <div class="foot__top">
+    <div class="foot__about">
+      <p>A creative studio for brands ready to move culture forward.</p>
+      <div class="foot__social">
+        <a href="https://www.instagram.com/thechangemediaco" data-magnetic aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
+        <a href="https://www.linkedin.com/in/thechange-media-397b77426" data-magnetic aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 9h3v10H5zM6.5 4.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10 9h3v1.5c.6-1 1.8-1.8 3.4-1.8 3 0 3.6 2 3.6 4.6V19h-3v-5c0-1.3 0-2.8-1.8-2.8S13 12.6 13 14v5h-3z" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61592889205934" data-magnetic aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.6-3.5h-3.1V8.6c0-.4.2-.6.5-.6z" fill="currentColor"/></svg></a>
+        <a href="https://youtube.com/@thechangemediaco" data-magnetic aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9v6l5-3z" fill="currentColor"/></svg></a>
+        <a href="https://pin.it/5evaA3exr" data-magnetic aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.1-2 .1-2.8l1.1-4.6s-.3-.6-.3-1.4c0-1.3.8-2.3 1.7-2.3.8 0 1.2.6 1.2 1.3 0 .8-.5 2-.8 3.1-.2.9.5 1.7 1.4 1.7 1.7 0 3-1.8 3-4.4 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.2 0 .8.3 1.7.7 2.2l.1.3-.3 1c0 .2-.2.2-.4.1-1.2-.6-1.9-2.3-1.9-3.7 0-3 2.2-5.8 6.3-5.8 3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5A9 9 0 1 0 12 3z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <div class="foot__col"><p>Services</p><a href="#services" data-link>Brand worlds</a><a href="#services" data-link>Digital experiences</a><a href="#services" data-link>Campaigns</a><a href="#services" data-link>Content strategy</a><a href="#services" data-link>Culture signals</a></div>
+    <div class="foot__col"><p>Studio</p><a href="#studio" data-link>About us</a><a href="https://thechangemediaco.com/package">Packages</a><a href="https://thechangemediaco.com/blog">Blogs</a><a href="#contact" data-link>Contact</a></div>
+    <button class="foot__up" data-magnetic data-cursor="Top" aria-label="Back to top">↑</button>
+  </div>
+  <div class="foot__word" aria-label="The Change"><span class="fw">T</span><span class="fw">H</span><span class="fw">E</span><span class="fw fw--gap"> </span><span class="fw fw--s">C</span><span class="fw fw--s">H</span><span class="fw fw--s">A</span><span class="fw fw--s">N</span><span class="fw fw--s">G</span><span class="fw fw--s">E</span></div>
+  <div class="foot__base"><span>© 2026 The Change Media. All rights reserved.</span><span>Drag the letters. Built for the next chapter.</span></div>
+</footer>
+
+<a class="wa" href="https://wa.me/917738220811?text=Hi!%20I'm%20interested%20in%20your%20services." aria-label="Chat with us on WhatsApp" data-magnetic>
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5l-.6-.3z" fill="currentColor"/></svg>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/InertiaPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
